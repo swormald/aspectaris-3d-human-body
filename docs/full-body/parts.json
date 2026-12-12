@@ -1,0 +1,77 @@
+[
+  {
+    "id": "398b19d4-7da9-564a-bb28-63ac5050f417",
+    "label": "Brain",
+    "node": "Allen_brain"
+  },
+  {
+    "id": "eba6dbbb-41c0-5902-b6ab-5c8de0c0e748",
+    "label": "Spinal cord",
+    "node": "VH_M_spinal_cord"
+  },
+  {
+    "id": "e80008e0-d331-5f3b-9e64-98a0c18b3b9c",
+    "label": "Heart",
+    "node": "VH_M_heart"
+  },
+  {
+    "id": "5d1644cf-f389-5365-8c3c-53f1ca0d9dee",
+    "label": "Left lung",
+    "node": "VH_M_lungs_L"
+  },
+  {
+    "id": "d8f0644a-ef0b-5581-972a-f50dce021e5b",
+    "label": "Right lung",
+    "node": "VH_M_lungs_R"
+  },
+  {
+    "id": "686ed74f-f268-576a-8897-9dad3a867879",
+    "label": "Liver",
+    "node": "VH_M_liver"
+  },
+  {
+    "id": "94956fd3-66fe-50dc-8304-d91ca970d427",
+    "label": "Pancreas",
+    "node": "VH_M_pancreas"
+  },
+  {
+    "id": "6a96828d-f518-5691-8dfa-42be4ef99ade",
+    "label": "Small intestine",
+    "node": "VH_M_small_intestine"
+  },
+  {
+    "id": "9f9e9f20-6615-572c-af50-3ede0c52268b",
+    "label": "Left kidney",
+    "node": "VH_M_left_kidney"
+  },
+  {
+    "id": "ba1dcb70-b926-547c-8ae4-03bc92e5b709",
+    "label": "Right kidney",
+    "node": "VH_M_right_kidney"
+  },
+  {
+    "id": "2a56df0f-ac03-5d3e-b591-71d3b3e076ef",
+    "label": "Urinary bladder",
+    "node": "VH_M_urinary_bladder"
+  },
+  {
+    "id": "22619ac4-b75c-5e45-85cc-bfc194dd61ec",
+    "label": "Spleen",
+    "node": "VH_M_spleen"
+  },
+  {
+    "id": "0c9631c9-2459-5668-9bea-cf208e0fb5e5",
+    "label": "Thymus",
+    "node": "VH_M_thymus"
+  },
+  {
+    "id": "3dbeea86-c68d-5bb2-ac2d-e044f13b17b6",
+    "label": "Skeleton",
+    "node": "VH_M_skeletal_system"
+  },
+  {
+    "id": "1cf91bff-95ec-5511-a764-f25ab946e9d8",
+    "label": "Muscular system",
+    "node": "VH_M_muscular_system"
+  }
+]
