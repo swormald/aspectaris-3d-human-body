@@ -10,3 +10,8 @@ fetches that asset directly. The GLB is unchanged, and its SHA-256 is recorded
 in the attribution file. The existing schematic body remains a separate object.
 
 Open the [heart preview](https://swormald.github.io/aspectaris-3d-human-body/heart/).
+
+The [full human body preview](https://swormald.github.io/aspectaris-3d-human-body/full-body/)
+uses the same approach with the Human Reference Atlas United Male v1.10
+assembly. The full GLB is fetched on demand from the source CDN. The part index
+exposes 15 selectable structures.
