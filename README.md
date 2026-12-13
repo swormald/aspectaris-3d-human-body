@@ -16,4 +16,4 @@ Open the [heart preview](https://swormald.github.io/aspectaris-3d-human-body/hea
 The [full human body preview](https://swormald.github.io/aspectaris-3d-human-body/full-body/)
 uses the same approach with the Human Reference Atlas United Male v1.10
 assembly. The full GLB is fetched on demand from the source CDN. The part index
-exposes 15 selectable structures.
+exposes 933 selectable structures.
