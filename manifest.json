@@ -4,8 +4,8 @@
   "repoType": "object-3d",
   "name": "Human body model",
   "entrypoints": {
-    "model": "body.glb",
-    "parts": "parts.json"
+    "model": "assets/body.glb",
+    "parts": "assets/parts.json"
   },
   "format": "glb-parts-v1"
 }
